@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión de Rescate - Protocolo A.U.R.O.R.A.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🚀</span> <strong>Misión de Rescate - Protocolo A.U.R.O.R.A.</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Plan de Vuelo</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el Comandante de Misión.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Descubrir que las instrucciones para computadoras y robots deben seguir reglas súper exactas para funcionar.</li>
+                                        <li>Identificar y corregir errores comunes de sintaxis (puntuación, paréntesis, llaves, comillas) en un contexto de juego.</li>
+                                        <li>Asociar reglas de código con acciones físicas y kinestésicas para mejorar la retención.</li>
+                                        <li>Colaborar en parejas para resolver un problema lógico y de atención al detalle.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">¡Despegue! - Intro y Contexto</strong></li>
+                                        <li><strong class="tactic-highlight">¡Entrenamiento de Astronauta! - Brain Gym</strong></li>
+                                        <li><strong class="tactic-highlight">¡A la Misión! - El Challenge</strong></li>
+                                        <li><strong class="tactic-highlight">¡Reporte de Misión! - Think-Pair-Share</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Reparación exitosa del código del robot A.U.R.O.R.A. en la plataforma, demostrando la internalización de 4 reglas básicas de sintaxis a través del juego y la colaboración.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Presentación de diapositivas (5 diapositivas).</li>
+                                        <li>Plataforma o juego "Consola de Reparación" lista para los estudiantes.</li>
+                                        <li>Dispositivos (computadoras o tabletas) para los estudiantes, preferiblemente uno por pareja.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Verificación de Sistemas:</strong>
+                                            <ul>
+                                                <li>Asegurarse de que la plataforma "Consola de Reparación" funcione correctamente en los dispositivos de los alumnos.</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar la conexión a internet y el proyector.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos del "Comandante" y, muy importante, practicar los 4 gestos kinestésicos del "Brain Gym".</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: ¡Despegue! - Intro y Contexto ⏰ 5 minutos</h2>
+                <p>Captar la atención de los estudiantes con una narrativa de aventura espacial y presentar la misión.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: ¡El Saludo del Comandante! ⏰ 1 minuto</h3>
+                            <p>Dar la bienvenida a los "cadetes" con energía y establecer el tono de la sesión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Hola, súper ingenieros e ingenieras del espacio! ¡Bienvenidos al Control de Misión! ¿Están listos para la aventura más grande de la galaxia? ¡Quiero oír un SÍ, COMANDANTE!<br><em>(Esperar respuesta entusiasta de los alumnos).</em></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Emergencia en Marte! ⏰ 4 minutos</h3>
+                            <p>Proyecta Diapositiva 1. Presentar el problema con el robot A.U.R.O.R.A. usando storytelling para generar urgencia y propósito.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Rápido, les cuento! Tenemos robots exploradores en Marte, ¡como autitos con cámaras que manejamos desde aquí! <em>(Señalar la imagen del rover en la diapositiva)</em>. Les enviamos listas de órdenes para que se muevan y trabajen.<br><br>Pero... ¡tenemos un problema GIGANTE! Nuestro mejor robot, A.U.R.O.R.A., fue golpeado por una tormenta del sol. ¡Y la tormenta le tiró como un jugo pegajoso a todas sus instrucciones! <em>(Hacer un gesto de desastre)</em>.<br><br>¡Ahora las órdenes están todas manchadas, borrosas y revueltas! A.U.R.O.R.A. no entiende NADA y está congelado en Marte. ¡Necesitamos a los mejores limpiadores de códigos de la galaxia! <em>(Señalar a los alumnos)</em> ¡Y esos son USTEDES! Su misión: ¡limpiar esas manchas y arreglar las instrucciones para que A.U.R.O.R.A. despierte! ¿Aceptan la misión, cadetes?<br><em>Alumnos: "¡SÍ!"</em></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: ¡Entrenamiento de Astronauta! - Brain Gym ⏰ 10 minutos</h2>
+                <p>Enseñar las reglas básicas de sintaxis de forma kinestésica y memorable.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: La Caja de Herramientas Mágicas ⏰ 2 minutos</h3>
+                            <p>Proyecta Diapositiva 2. Introducir la idea de que los robots necesitan instrucciones perfectas y presentar las "herramientas" que aprenderán.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Perfecto! Pero para arreglar códigos de robot, necesitan herramientas especiales. Los robots son muy listos, pero súper, súper quisquillosos. ¡Si una orden no está PERFECTA, se confunden! Les enseñaré los 4 trucos secretos de nuestra Caja de Herramientas Mágicas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Las 4 Herramientas en Acción! ⏰ 8 minutos</h3>
+                            <p>Proyecta Diapositiva 3. Guiar a los estudiantes a través de cuatro movimientos corporales, cada uno representando una regla de código.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Vamos a mover el cuerpo para aprender! ¡Todos de pie! ¡Repitan después de mí!<br><br><strong>¡El PUÑO FINAL! (;)</strong> ¡Cada orden necesita un golpe final para que el robot sepa que terminó! ¡Es el punto y coma! Cuando yo diga '¡Puño final!', todos hacemos un golpe seco en el aire. ¡Así: ;! ¿Listos? ¡Mover adelante! <em>(todos hacen ¡PUNCH!)</em>. ¡Encender luz! <em>(¡PUNCH!)</em>.<br><br><strong>¡Las BURBUJAS DE SECRETO! ("")</strong> ¡Los mensajes que el robot dice van dentro de comillas, como un secreto en una burbuja! Pongan sus manos alrededor de la boca y digan conmigo: "¡HOLA, MARTE!". ¡Genial!<br><br><strong>¡El ABRAZO DE EQUIPO! ({})</strong> ¡A veces, muchas órdenes van juntas en un equipo! Para eso usamos un gran abrazo. ¡Abran los brazos para empezar el abrazo {... y ahora ciérrenlo fuerte }! ¡Así el robot sabe que todas esas órdenes son amigas!<br><br><strong>¡La CAJITA DE DETALLES! (())</strong> Si una orden necesita un número, como 'avanza 5 pasos', ¡el número va dentro de una cajita segura hecha con las manos! ¡Junten sus manos como si sostuvieran un tesoro! ¡Esa es su cajita ()!<br><br>¡Repaso veloz! ¡Puño final! <em>(PUNCH)</em>. ¡Burbuja de secreto! <em>(Gesto)</em>. ¡Abrazo de equipo! <em>(Gesto)</em>. ¡Cajita de detalles! <em>(Gesto)</em>. ¡Están listos para reparar!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: ¡A la Misión! - El Challenge ⏰ 15 minutos</h2>
+                <p>Los estudiantes aplican lo aprendido en una actividad práctica en parejas.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: ¡Preparen sus Naves! ⏰ 3 minutos</h3>
+                            <p>Proyecta Diapositiva 4. Organizar a los estudiantes en equipos, explicar la interfaz y dar la señal de inicio.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡A sus puestos, cadetes! ¡Encuentren a su compañero de equipo! ¡Serán un dúo de ingenieros! En su pantalla tienen la consola de reparación.<br><em>(Señalar las partes en la diapositiva)</em>. Izquierda: ¡Módulos rotos! ¡Esas luces rojas 🔴 tienen que volverse verdes 🟢! Centro: ¡El código manchado que deben limpiar! Derecha: ¡Su Caja de Herramientas por si la necesitan!<br><br>¡Su misión empieza en 3... 2... 1... A REPARAR!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Reparando a A.U.R.O.R.A.! ⏰ 12 minutos</h3>
+                            <p>Facilitar la actividad mientras los alumnos trabajan, usando el lenguaje de las "herramientas mágicas" para dar pistas. La Diapositiva 4 puede permanecer proyectada.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant"><em>(Mientras caminas por el salón, dirígete a los equipos con estas pistas)</em><br><br> "¡Equipo Cometa, veo una orden sin su... PUÑO FINAL!"<br><br>"¡Equipo Galaxia! ¡Ese mensaje necesita sus... BURBUJas DE SECRETO!"<br><br>"¡Ojo, Equipo Estrella! A ese ABRAZO DE EQUIPO le falta el cierre. ¡No dejen que se escape el código!"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: ¡Reporte de Misión! - Think-Pair-Share ⏰ 5 minutos</h2>
+                <p>Consolidar el aprendizaje a través de la reflexión y el intercambio en grupos pequeños.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: ¡Formen Escuadrones! ⏰ 1 minuto</h3>
+                            <p>Reagrupar a las parejas en grupos más grandes para compartir sus experiencias.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡TIEMPO, EQUIPOS! ¡Manos arriba! Ahora, cada pareja se une a otra pareja que esté cerca. ¡Conviértanse en un ESCUA-DRÓN de cuatro!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Charla de Ingenieros! ⏰ 4 minutos</h3>
+                            <p>Proyecta Diapositiva 5. Guiar una breve discusión en los escuadrones y realizar un sondeo rápido para cerrar la misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Escuadrones, tienen dos minutos para compartir sus secretos! Respondan rápido: ¿Cuál fue el error más tramposo que encontraron? ¿Y qué herramienta mágica usaron más? ¡Hablen!<br><br><em>(Después de 2 minutos)</em><br><br>¡Rápido, levanten la mano los escuadrones que dicen que el error más tramposo fue el 'abrazo'! ¿Y los que dicen que fue el 'puño final'?<br><br>¡Fantástico trabajo, ingenieros! Han limpiado los protocolos y A.U.R.O.R.A. está casi lista para moverse. ¡Han demostrado ser los mejores reparadores de la galaxia! ¡Misión cumplida... por ahora!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
